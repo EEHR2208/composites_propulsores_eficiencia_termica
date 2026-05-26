@@ -1,0 +1,54 @@
+\section{Materiales Compuestos para Propulsores}
+
+\subsection{Composites Carbono-Carbono (C/C)}
+
+Particularmente llamativo resulta el comportamiento de los composites carbono-carbono en regímenes de temperatura extrema. Lejos de ser una solución universal, estos materiales destacan por su extraordinaria estabilidad térmica y baja densidad, cualidades que los convierten en candidatos naturales para toberas de expansión y componentes expuestos a flujos hipersónicos.
+
+Peters y colaboradores \cite{Peters2024} enfatizan cómo los C/C mantienen integridad estructural por encima de los 2500\,K, con coeficientes de expansión térmica notablemente bajos. Esta característica minimiza esfuerzos internos durante los transitorios de encendido y apagado. Sin embargo, su vulnerabilidad a la oxidación activa en atmósferas oxigenadas obliga al empleo de recubrimientos protectores —generalmente basados en SiC o ZrB$_2$— cuya durabilidad bajo ciclos repetidos sigue siendo objeto de intenso escrutinio.
+
+En la práctica, la conductividad térmica efectiva juega un rol central en la disipación de calor. Una aproximación ampliamente utilizada para estimarla en materiales anisotrópicos como estos se expresa mediante
+
+\begin{equation}
+k_{\text{eff}} = V_f k_f + (1-V_f)k_m + k_{\text{interface}}
+\label{eq:conductividad_efectiva}
+\end{equation}
+
+donde $V_f$ representa la fracción volumétrica de fibras, y el término de interfaz captura efectos de contacto imperfecto. Esta ecuación (Eq.~\ref{eq:conductividad_efectiva}), aunque simplificada, ofrece una primera estimación útil durante las etapas conceptuales de diseño.
+
+\subsection{Ceramic Matrix Composites (CMCs)}
+
+Resulta revelador observar cómo las ceramic matrix composites, especialmente las ultra-high temperature variants (UHTCMCs), han evolucionado desde conceptos de laboratorio hasta pruebas en condiciones reales de propulsión. Sciti et al. \cite{Sciti2023} documentan ensayos en toberas expuestas a flujos de alta entalpía, revelando una resistencia a la erosión térmica superior a la de muchas aleaciones refractarias, junto con capacidad de reutilización después de múltiples ciclos.
+
+Estos materiales combinan matrices cerámicas (típicamente ZrB$_2$, HfB$_2$ o SiC) con refuerzos de fibra continua. La mejora en tenacidad a la fractura respecto a cerámicas monolíticas constituye uno de sus mayores logros. Aun así, no todo son ventajas: su mayor densidad relativa en comparación con los C/C exige optimizaciones geométricas agresivas si se busca maximizar la reducción de masa. En muchos casos estudiados, el compromiso entre resistencia a la oxidación y peso específico determina la selección final.
+
+\subsection{Composites Híbridos y Multimatrix}
+
+Uno de los desarrollos más prometedores en los últimos años consiste en las arquitecturas híbridas y multimatrix. Lejos de representar meras combinaciones aditivas, estas configuraciones buscan explotar las fortalezas de cada familia mientras mitigan sus debilidades inherentes.
+
+Meiirbekov y colaboradores \cite{Meiirbekov2025} realizan un análisis comparativo exhaustivo que sirve de base para la siguiente tabla de especificaciones:
+
+\begin{table}[h]
+\centering
+\caption{Especificaciones clave de familias de composites para aplicaciones en propulsores.}
+\label{tab:especificaciones}
+\begin{tabular}{lcccc}
+\toprule
+Familia & Densidad (g/cm³) & Temp. máx. (K) & Resistencia oxidación & Reusabilidad estimada \\
+\midrule
+C/C & 1.7--1.9 & $>$2500 & Baja (requiere recub.) & Media \\
+UHTCMCs & 4.5--6.5 & 2200--2400 & Alta & Alta \\
+Híbridos multimatrix & 2.5--4.0 & 2300--2500 & Media-Alta & Alta \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La tabla anterior ilustra claramente las oportunidades de diseño multimaterial. Configuraciones donde capas C/C se combinan con UHTCMCs en zonas de mayor agresión térmica tienden a ofrecer el mejor balance global. No obstante, cabe matizar que los desafíos de fabricación —unión entre capas, diferencias en CTE y control de defectos— aumentan la complejidad y requieren metodologías de modelado avanzadas, aspecto que se abordará en secciones posteriores.
+
+La selección de materiales deja de ser una decisión aislada para convertirse en un ejercicio integral de optimización multidisciplinaria. Esta perspectiva guía el enfoque propuesto en el presente trabajo, donde se prioriza precisamente la integración inteligente de estas familias.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{fig3.png}
+\caption{Esquema comparativo de microestructuras típicas: (a) Composite Carbono-Carbono, (b) UHTCMC y (c) configuración híbrida multimatrix.}
+\label{fig:microestructuras}
+\end{figure}

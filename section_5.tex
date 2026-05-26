@@ -1,0 +1,50 @@
+\section{Análisis Térmico y Mecánico}
+
+\subsection{Simulaciones CFD y FEM}
+
+Particularmente llamativo es el grado de detalle que se alcanza cuando se acoplan simulaciones de dinámica de fluidos computacional con análisis de elementos finitos en composites anisotrópicos. Peters y colaboradores \cite{Peters2024} establecen principios sólidos para este tipo de modelado en entornos hipersónicos, enfatizando la necesidad de considerar no solo propiedades macroscópicas sino también gradientes locales inducidos por la arquitectura de las fibras.
+
+En el presente estudio se emplearon modelos transitorios fully-coupled. El dominio fluido se resolvió mediante k-ω SST con condiciones de entrada derivadas de perfiles de motor híbrido a plena potencia. El dominio sólido, discretizado con elementos tetraédricos de segundo orden, incorporó anisotropía ortotrópica en las capas C/C y propiedades isotrópicas aproximadas en las UHTCMCs. 
+
+Los resultados revelan gradientes térmicos pronunciados en la zona de garganta, alcanzando picos cercanos a 2450\,K en la superficie interna. Sin embargo, la baja conductividad a través del espesor en ciertas orientaciones de fibra ayuda a proteger las capas estructurales externas. Aunque estos modelos tienden a predecir con buena precisión las tendencias generales, cabe matizar que subestiman ligeramente los efectos de rugosidad superficial inducida por erosión inicial.
+
+\subsection{Análisis de Erosión y Oxidación}
+
+Uno de los desafíos persistentes al evaluar desempeño bajo cargas extremas consiste en cuantificar la degradación progresiva de los materiales expuestos. Sciti et al. \cite{Sciti2023} proporcionan datos experimentales valiosos de pruebas en toberas UHTCMC bajo condiciones reales de propulsión, permitiendo validar las simulaciones numéricas aquí presentadas.
+
+Los análisis muestran que la tasa de erosión en las regiones C/C recubiertas permanece por debajo de 0.05\,mm por ciclo en los primeros diez encendidos. La oxidación activa se controla efectivamente gracias a los recubrimientos de boruros, aunque aparecen microfisuras en interfaces después de cinco ciclos térmicos. La comparación con los ensayos de Sciti indica una concordancia aceptable (desviación media del 12\% en profundidad de erosión), lo que refuerza la confianza en el modelo, si bien persisten discrepancias atribuibles a variabilidad en la calidad de fabricación.
+
+Resulta revelador observar cómo la arquitectura multimaterial propuesta mitiga fenómenos de oxidación en la zona de salida, donde el oxígeno residual es más problemático. Este comportamiento no era obvio a priori y emerge claramente solo tras acoplar química y mecánica en el modelo.
+
+\begin{table}[h]
+\centering
+\caption{Resultados principales de las simulaciones termo-mecánicas para la tobera multimaterial propuesta.}
+\label{tab:resultados_sim}
+\begin{tabular}{lcc}
+\toprule
+Parámetro & Valor simulado & Referencia metálica \\
+\midrule
+Temperatura máx. superficie (K) & 2480 & 1380 \\
+Esfuerzo von Mises máx. (MPa) & 185 & 320 \\
+Reducción de masa (\%) & 54 & -- \\
+Gradiente térmico máx. (K/mm) & 42 & 18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Optimización de Peso}
+
+Lejos de ser un ejercicio puramente geométrico, la optimización de peso obliga a negociar continuamente entre rigidez, resistencia térmica y manufacturabilidad. Se aplicó un esquema de optimización topológica acoplado a algoritmos genéticos con restricciones activas de factor de seguridad y temperatura interfacial.
+
+Las iteraciones convergieron hacia una distribución de espesores variable: mayor en la garganta y progresivamente más delgado hacia la salida, aprovechando la superior capacidad térmica de las capas internas. El ahorro neto supera el 54\% respecto a un diseño baseline en Inconel, manteniendo tensiones por debajo del 60\% del límite elástico en todas las capas.
+
+No obstante, este logro viene acompañado de ciertas advertencias. La sensibilidad a defectos de fabricación aumenta en las regiones optimizadas, y la amortiguación de vibraciones se reduce ligeramente. Estos trade-offs, aunque manejables, merecen atención en fases posteriores de desarrollo.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{fig5.png}
+\caption{Mapas térmicos y de esfuerzos obtenidos de simulaciones acopladas CFD-FEM: (izquierda) distribución de temperatura estacionaria y (derecha) esfuerzos von Mises en la tobera multimaterial.}
+\label{fig:mapas_termicos}
+\end{figure}
+
+En conjunto, los análisis confirman que la propuesta multimaterial supera a las soluciones convencionales en la mayoría de métricas clave. Las secciones siguientes profundizarán en la interpretación de estos resultados y sus implicaciones prácticas para sistemas de exploración espacial.

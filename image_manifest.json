@@ -1,0 +1,23 @@
+{
+    "fig1.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas principales, sin sombras, sin gradientes, sin texto incrustado, vista en corte longitudinal de un propulsor de cohete híbrido, etiquetas externas removidas, resaltar claramente cámara de combustión y tobera con patrones de material diferente, líneas limpias y precisas, estilo IEEE técnico"
+    },
+    "fig2.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y ejes, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, gráfico de línea temporal desde 1950 a 2025, ejes claros, curvas de evolución para aleaciones metálicas, C/C, CMCs y multimatrix, flechas indicativas de reducción de masa porcentual, estilo técnico IEEE limpio y preciso, vista horizontal"
+    },
+    "fig3.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas principales, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, tres paneles etiquetados externamente (a) (b) (c), mostrar microestructuras esquemáticas: fibras en matriz para C/C, partículas cerámicas con fibras para UHTCMC, capas diferenciadas para híbrido multimatrix, líneas limpias y precisas, estilo IEEE técnico vectorial"
+    },
+    "fig4.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y contornos, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, corte longitudinal de tobera de cohete mostrando capas multimaterial diferenciadas con patrones de textura sutil para C/C interna, UHTCMC externa y zonas de transición gradual, dimensiones y flechas de flujo externas removidas, estilo vectorial técnico IEEE limpio y preciso, vista en sección"
+    },
+    "fig5.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y contornos, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, dos paneles lado a lado: izquierda mapa de temperatura con escala de color en tonos azules a rojos, derecha mapa de esfuerzos von Mises con escala de grises a azul, corte longitudinal de tobera multimaterial, líneas de contorno limpias, estilo vectorial técnico IEEE preciso y profesional"
+    },
+    "fig6.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y ejes, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, dos paneles lado a lado: izquierda gráfico de dispersión masa específica versus temperatura, derecha gráfico de barras comparando ciclos de reusabilidad para diferentes configuraciones (metálica, C/C, UHTCMC, multimatrix), líneas y marcadores limpios, leyendas externas removidas, estilo vectorial técnico IEEE preciso y profesional"
+    },
+    "fig7.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, diagrama de roadmap conceptual con bloques principales (arquitectura multimaterial, simulación, fabricación, validación experimental) conectados por flechas de progreso, iconos esquemáticos simples de cohete y tobera, estilo vectorial técnico IEEE limpio y profesional"
+    }
+}

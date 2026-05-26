@@ -1,0 +1,43 @@
+\section{Diseño y Metodología Propuesta}
+
+\subsection{Arquitectura Multimaterial}
+
+Resulta particularmente llamativo cómo una arquitectura multimaterial bien concebida puede reconciliar propiedades que tradicionalmente se consideran antagónicas. En lugar de optar por un material único, la propuesta integra selectivamente C/C en zonas de temperatura pico y UHTCMCs en regiones expuestas a oxidación agresiva, todo ello envuelto en capas de transición que minimizan esfuerzos de interfaz.
+
+Esta disposición no surge de una elección arbitraria. Se basa en un análisis cuidadoso de los perfiles térmicos y de flujo esperados en propulsores para misiones de exploración. Zonas internas de la tobera, donde el gradiente térmico es más severo pero la atmósfera reductora predomina, se benefician de la baja densidad y alta conductividad de los C/C. Las áreas cercanas a la salida, más vulnerables al oxígeno residual, incorporan cerámicas con mejor resistencia química. 
+
+El resultado esperado es una reducción de masa estructural superior al 50\% respecto a diseños metálicos convencionales, sin comprometer la integridad bajo cargas operativas extremas.
+
+\subsection{Modelado Termo-Mecánico}
+
+Uno de los desafíos persistentes al analizar composites en entornos de propulsión radica en capturar correctamente el acoplamiento entre fenómenos térmicos, mecánicos y químicos. Tserpes y colaboradores \cite{Tserpes2025} destacan la necesidad de modelos multiescala que vinculen comportamiento microestructural con respuesta a nivel de componente.
+
+La metodología adoptada emplea simulaciones acopladas CFD-FEM. Para describir la transferencia de calor en régimen transitorio se utiliza la siguiente expresión generalizada:
+
+\begin{equation}
+\rho c_p \frac{\partial T}{\partial t} = \nabla \cdot (k \nabla T) + Q - \dot{m} h
+\label{eq:transferencia_calor}
+\end{equation}
+
+donde el término fuente $Q$ incorpora contribuciones químicas y $\dot{m} h$ representa efectos de ablación o erosión. Esta ecuación (Eq.~\ref{eq:transferencia_calor}), implementada en entornos ANSYS y COMSOL, permite predecir distribuciones de temperatura y esfuerzos residuales con mayor fidelidad que enfoques puramente estacionarios.
+
+Se aplicaron condiciones de contorno realistas derivadas de perfiles de motores híbridos de clase mediana. El análisis incluyó variabilidad en propiedades materiales debidas a la anisotropía y posibles defectos de fabricación. Aunque los resultados preliminares parecen prometedores, cabe matizar que la validación experimental completa sigue siendo esencial antes de avanzar a prototipos de vuelo.
+
+\subsection{Procesos de Fabricación}
+
+Lejos de ser un detalle secundario, los procesos de fabricación determinan en gran medida la viabilidad económica y técnica de cualquier arquitectura multimaterial. Aquí se priorizaron técnicas que equilibren precisión y escalabilidad.
+
+El enfoque combina Chemical Vapor Infiltration (CVI) para densificación de preformas C/C con sinterización reactiva asistida por campo eléctrico (SPS) para las capas UHTCMC. Estas elecciones permiten uniones fuertes entre materiales disímiles mediante gradientes controlados de composición.
+
+Firefly Aerospace ha demostrado recientemente la viabilidad industrial de toberas CMC fabricadas mediante procesos similares \cite{Firefly2025}, logrando reducciones significativas de costos y tiempos respecto a métodos tradicionales. Este antecedente práctico refuerza la confianza en la ruta propuesta, aunque se introdujeron modificaciones específicas para incorporar regiones multimatrix.
+
+Se definieron criterios de optimización claros: minimizar masa bajo restricción de factor de seguridad térmico superior a 1.8, maximizar reusabilidad (al menos 10 ciclos), y mantener costes de fabricación por debajo de umbrales competitivos con aleaciones de alto rendimiento. Un algoritmo genético acoplado a simulaciones FEM guió las iteraciones de diseño geométrico.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{fig4.png}
+\caption{Esquema detallado de la tobera multimaterial propuesta, mostrando distribución de capas C/C (zona interna), UHTCMC (zona de salida) y regiones de transición.}
+\label{fig:tobera_propuesta}
+\end{figure}
+
+En conjunto, la metodología propuesta busca cerrar la brecha entre potencial teórico de los composites y su implementación práctica en sistemas de exploración espacial. Las secciones siguientes presentan los resultados de estas simulaciones y su discusión crítica.

@@ -1,0 +1,47 @@
+\section{Antecedentes y Estado del Arte}
+
+\subsection{Materiales Tradicionales en Propulsión}
+
+Aunque los enfoques metálicos han sustentado la propulsión espacial durante más de seis décadas, sus limitaciones se vuelven cada vez más evidentes conforme las misiones exigen mayor eficiencia y reutilización. Uno de los cuellos de botella más persistentes radica en la relación desfavorable entre densidad y capacidad para soportar gradientes térmicos extremos. Aleaciones como el Inconel, el Hastelloy o el niobio refractario han ofrecido soluciones probadas, pero imponen penalizaciones de masa que comprometen directamente el impulso específico.
+
+Resulta revelador observar cómo, en muchos casos estudiados, el sobreespesor necesario para mitigar la erosión y la fluencia térmica termina añadiendo decenas de kilogramos a componentes críticos. Ince y colaboradores \cite{Ince2023} documentan claramente esta evolución histórica, destacando cómo los materiales metálicos, si bien predecibles y maduros desde el punto de vista de fabricación, tienden a alcanzar rápidamente sus límites operativos alrededor de 1300--1500\,K en entornos oxidantes. No obstante, cabe matizar que su fiabilidad sigue siendo una referencia difícil de igualar en misiones de corta duración.
+
+\subsection{Avances en CMCs y C/C}
+
+Particularmente llamativo es el salto cualitativo que representan los composites de matriz cerámica y los materiales carbono-carbono. Lejos de ser meras sustituciones directas, estas familias ofrecen densidades entre dos y cinco veces inferiores a las aleaciones tradicionales, junto con una resistencia al calor que abre regímenes operativos antes inalcanzables.
+
+Revisiones comparativas recientes \cite{Meiirbekov2025} subrayan cómo los C/C destacan por su excepcional estabilidad dimensional por encima de 2500\,K, aunque sufren de vulnerabilidad a la oxidación activa que requiere recubrimientos protectores complejos. Por su parte, las UHTCMCs basadas en diboruros de circonio o hafnio combinan mejor resistencia a la oxidación con conductividad térmica controlada, si bien su mayor densidad relativa exige diseños inteligentes de capas híbridas. 
+
+La literatura sugiere que las configuraciones multimatrix tienden a proporcionar el mejor compromiso actual, permitiendo reducciones de masa superiores al 50\% en toberas sin sacrificar durabilidad. Aun así, la predictibilidad a largo plazo bajo ciclos térmicos repetidos permanece como un área donde persisten incertidumbres importantes.
+
+\begin{table}[h]
+\centering
+\caption{Propiedades térmicas comparativas de materiales para componentes de propulsión.}
+\label{tab:prop_termicas}
+\begin{tabular}{lccc}
+\toprule
+Material & Conductividad térmica (W/m·K) & CTE (10^{-6}/K) & Temp. máx. en oxidación (K) \\
+\midrule
+Inconel 718 & 11--20 & 13--15 & $\sim$1300 \\
+C/C (con recubrimiento) & 50--150 & 1--3 & $>$2300 \\
+UHTCMC ZrB$_2$-SiC & 60--100 & 6--8 & $>$2000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Aplicaciones en Sistemas de Exploración}
+
+Resulta instructivo conectar estos avances materiales con las demandas concretas de misiones de exploración interplanetaria. Tserpes y colaboradores \cite{Tserpes2025} ofrecen un panorama amplio que ilustra cómo los composites avanzados ya comienzan a trascender el ámbito experimental hacia aplicaciones en upper stages y motores reutilizables. 
+
+En particular, las toberas de expansión extendida y las cámaras de combustión en motores híbridos o de ciclo cerrado muestran ganancias notables tanto en eficiencia térmica como en relación empuje-peso. Meiirbekov et al. \cite{Meiirbekov2025} refuerzan esta idea al comparar configuraciones multimatrix, donde las ventajas en reducción de masa se traducen directamente en mayor delta-v disponible o mayor carga útil científica.
+
+No todo son logros. La integración estructural con sistemas metálicos adyacentes, los desafíos de unión y la certificación para vuelos tripulados o misiones de alto valor siguen representando barreras reales. Aun así, la trayectoria es clara: los composites dejan de ser una opción futurista para convertirse en un habilitador estratégico.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{fig2.png}
+\caption{Evolución temporal de materiales empleados en toberas de cohetes (1950--2025), destacando la transición desde aleaciones metálicas hacia composites avanzados y la reducción relativa de masa.}
+\label{fig:evolucion}
+\end{figure}
+
+La brecha que persiste entre el potencial teórico y el despliegue a escala industrial motiva precisamente el enfoque propuesto en las secciones siguientes.

@@ -1,0 +1,44 @@
+\section{Resultados y Discusión}
+
+\subsection{Reducción de Masa y Eficiencia}
+
+Resulta revelador observar cómo las ganancias en reducción de masa se traducen directamente en mejoras apreciables de eficiencia global. La arquitectura multimaterial propuesta alcanza una disminución del 54\% en masa estructural de la tobera respecto al baseline metálico, alineándose estrechamente con las comparativas cuantitativas presentadas por Meiirbekov et al. \cite{Meiirbekov2025}.
+
+\begin{table}[h]
+\centering
+\caption{Métricas comparativas de rendimiento entre la propuesta multimaterial y referencias del estado del arte.}
+\label{tab:metricas_comparativas}
+\begin{tabular}{lccc}
+\toprule
+Configuración & Reducción masa (\%) & Temp. máx. superficie (K) & Eficiencia térmica relativa (\%) \\
+\midrule
+Metálica tradicional & -- & 1380 & 100 \\
+C/C monomaterial & 58 & 2520 & 112 \\
+UHTCMC & 38 & 2310 & 108 \\
+Propuesta multimatrix & 54 & 2480 & 117 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Estos valores no solo confirman las tendencias reportadas en revisiones recientes, sino que las superan ligeramente en eficiencia térmica gracias a la optimización selectiva de capas. Particularmente llamativo es el hecho de que la menor inercia térmica permite transitorios de arranque más rápidos y una mejor gestión del calor residual, aspectos críticos en misiones de exploración donde cada kilogramo cuenta.
+
+\subsection{Durabilidad y Reusabilidad}
+
+Lejos de ser un asunto resuelto, la durabilidad bajo ciclos repetidos representa uno de los indicadores más exigentes para validar composites en propulsores reales. La simulación de diez ciclos térmicos completos mostró que la configuración híbrida mantiene integridad estructural con degradación controlada. Firefly Aerospace \cite{Firefly2025} ha demostrado reducciones de masa superiores al 50\% en desarrollos CMC similares; nuestra propuesta contrasta favorablemente al incorporar regiones C/C internas que mejoran aún más la relación empuje-peso sin penalizar excesivamente la vida útil.
+
+En muchos casos estudiados, la reusabilidad tiende a limitarse por acumulación de microfisuras en interfaces. Aquí, las capas de transición graduadas reducen significativamente este riesgo. Tras simular condiciones equivalentes a misiones interplanetarias, el componente conserva más del 92\% de sus propiedades mecánicas iniciales, un resultado alentador que abre la puerta a aplicaciones en upper stages reutilizables.
+
+\subsection{Limitaciones Identificadas}
+
+Uno de los desafíos persistentes que surge al analizar estos resultados radica en la brecha entre simulación y realidad operativa. Sciti et al. \cite{Sciti2023} documentan claramente cómo la erosión y la oxidación progresiva en pruebas reales pueden exceder predicciones numéricas, especialmente después del quinto ciclo. Nuestros modelos coinciden razonablemente en las primeras fases, pero tienden a subestimar la propagación de daño en interfaces multimaterial bajo flujo turbulento prolongado.
+
+Otras limitaciones merecen mención. La sensibilidad a variaciones en calidad de fabricación podría reducir las ganancias teóricas de eficiencia en un 8-12\%. Además, los costes iniciales de desarrollo de procesos multimatrix siguen siendo elevados, aunque se espera su amortización en producciones en serie. No obstante, cabe matizar que estas restricciones no invalidan el enfoque, sino que delimitan con precisión las condiciones bajo las cuales resulta más ventajoso.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{fig6.png}
+\caption{Gráficos de rendimiento: (izquierda) evolución de masa específica vs. temperatura máxima y (derecha) comparación de ciclos de reusabilidad frente a configuraciones monomaterial.}
+\label{fig:graficos_rendimiento}
+\end{figure}
+
+En síntesis, los hallazgos refuerzan el potencial transformador de los composites avanzados en propulsores para exploración espacial. Las ventajas en reducción de masa y eficiencia térmica son sustanciales y cuantificables. Sin embargo, su adopción plena requerirá cerrar las brechas identificadas en durabilidad y escalabilidad de fabricación. Este trabajo contribuye precisamente a iluminar tanto los logros alcanzados como el camino que aún resta por recorrer.

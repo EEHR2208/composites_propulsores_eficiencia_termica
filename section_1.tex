@@ -1,0 +1,45 @@
+\section{Introducción}
+
+\subsection{Motivación y Problemática}
+
+Aunque los sistemas de propulsión han impulsado el progreso de la exploración espacial durante décadas, persisten limitaciones estructurales que comprometen el alcance y la eficiencia de las misiones interplanetarias. Uno de los desafíos más persistentes radica en el compromiso inevitable entre resistencia térmica extrema y masa total del vehículo. Las aleaciones metálicas tradicionales, si bien fiables en muchos escenarios, imponen penalizaciones de peso significativas que reducen el impulso específico y limitan la carga útil.
+
+Resulta particularmente llamativo observar cómo, en entornos donde las temperaturas superan con creces los 2000\,K y las presiones dinámicas fluctúan violentamente, los materiales convencionales alcanzan rápidamente sus límites. La erosión térmica, la oxidación y la fatiga termo-mecánica acelerada obligan a sobre-diseñar componentes críticos como cámaras de combustión y toberas, incrementando tanto el costo como la inercia del sistema completo.
+
+En este contexto, los materiales compuestos avanzados emergen como una vía prometedora. Revisones exhaustivas recientes \cite{Tserpes2025} subrayan cómo los composites carbono-carbono, las matrices cerámicas ultra-altas en temperatura (UHTCMCs) y las configuraciones híbridas ofrecen densidades notablemente inferiores a las aleaciones refractarias, al tiempo que mantienen —e incluso superan en ciertos regímenes— las prestaciones térmicas y mecánicas requeridas. No obstante, cabe matizar que la transición desde el laboratorio hasta aplicaciones operativas reales aún enfrenta brechas importantes en escalabilidad, resistencia a la oxidación prolongada y predictibilidad del comportamiento bajo ciclos térmicos extremos.
+
+\begin{table}[h]
+\centering
+\caption{Comparación de propiedades clave entre materiales tradicionales y composites avanzados para componentes de propulsión.}
+\label{tab:propiedades}
+\begin{tabular}{lcc}
+\toprule
+Material & Densidad (g/cm³) & Temperatura máx. operativa (K) \\
+\midrule
+Inconel 718 & 8.2 & $\approx$ 1300 \\
+C/C composites & 1.7--1.9 & $>$ 2500 \\
+UHTCMCs (ZrB$_2$-SiC) & 5.0--6.0 & $>$ 2200 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Contribuciones del Trabajo}
+
+Lejos de ser un asunto resuelto, la integración efectiva de composites en propulsores exige un análisis crítico que trascienda catálogos de propiedades. El presente trabajo aporta una revisión estructurada y una propuesta conceptual de arquitectura multimaterial orientada específicamente a sistemas de exploración. Particularmente, se enfatiza la reducción de masa estructural por encima del 50\% mientras se preserva —y en algunos casos mejora— la eficiencia térmica global.
+
+A partir de la literatura disponible \cite{Tserpes2025}, se identifican brechas concretas en el diseño de toberas para motores reutilizables y se propone un enfoque que combina simulación termo-mecánica acoplada con consideraciones de fabricación aditiva. Este enfoque no pretende ser universal, sino pragmático: prioriza componentes críticos donde la relación beneficio-costo resulta más favorable.
+
+\subsection{Estructura del Artículo}
+
+El documento se organiza de manera progresiva. Tras esta introducción, la Sección 2 revisa antecedentes y estado del arte con énfasis en la evolución desde materiales metálicos hasta composites de última generación. La Sección 3 profundiza en las familias de materiales más relevantes, mientras que la Sección 4 detalla la metodología de diseño propuesta. 
+
+Posteriormente, los análisis térmicos y mecánicos ocupan la Sección 5, seguidos de resultados y discusión en la Sección 6. Finalmente, la Sección 7 sintetiza conclusiones y sugiere líneas de investigación futura. 
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{fig1.png}
+\caption{Diagrama esquemático de un propulsor de cohete híbrido destacando zonas críticas donde se proponen composites avanzados (tobera y cámara de combustión).}
+\label{fig:propulsor}
+\end{figure}
+
+Pruebas experimentales recientes con UHTCMCs en condiciones reales de propulsión \cite{Sciti2023} ofrecen evidencia preliminar de viabilidad, aunque su integración en arquitecturas completas requiere todavía avances significativos en modelado y fabricación. Este artículo busca contribuir precisamente en esa dirección.
